@@ -1,4 +1,4 @@
-* [FreeCONF YANG Parser]
+* [FreeCONF YANG Parser](https://github.com/freeconf/yang)
   * [FreeCONF YANG Parser Wiki](https://github.com/freeconf/yang/wiki)
 * [RESTCONF RFC](https://tools.ietf.org/html/rfc8040)
   * [Call Home RFC](https://tools.ietf.org/html/rfc8071)
