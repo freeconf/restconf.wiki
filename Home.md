@@ -1,4 +1,4 @@
-[[Why RESTCONF]]
-[[Resources]]
-[[Examples]]
+* [[Why RESTCONF]]
+* [[Resources]]
+* [[Examples]]
 
