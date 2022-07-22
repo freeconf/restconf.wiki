@@ -1,3 +1,4 @@
-* [[Why RESTCONF]]
-* Examples
-  * [[Code generation]]
+[[Why RESTCONF]]
+[[Resources]]
+[[Examples]]
+
