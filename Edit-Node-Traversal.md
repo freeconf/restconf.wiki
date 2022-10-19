@@ -1,20 +1,20 @@
-When initiate an edit on your application you might want to call custom functions to create data structures at the beginning of the edit, at the end or at some point along the way.  You might also want to implement custom locking. This document will go thru your options using FreeCONF library.
+When initiating an edit on your application you might want to call custom functions to create data structures at the beginning of the edit, at the end or at some point along the way.  You might also want to implement custom locking. This document will go thru your options using FreeCONF library.
 
 ```go
 type Node interface {
 
     // Hook before an edit is made. opportunity to reject potential edit or create locks
-	BeginEdit(r NodeRequest) error
+    BeginEdit(r NodeRequest) error
 
     // Called to navigate and process edits
-	Child(r ChildRequest) (child Node, err error)
-	Next(r ListRequest) (next Node, key []val.Value, err error)
-	Field(r FieldRequest, hnd *ValueHandle) error
+    Child(r ChildRequest) (child Node, err error)
+    Next(r ListRequest) (next Node, key []val.Value, err error)
+    Field(r FieldRequest, hnd *ValueHandle) error
 
 
     // Hook after an edit is made. opportunity to trigger persistance, finalize edit
     // or free locks
-	EndEdit(r NodeRequest) error
+    EndEdit(r NodeRequest) error
 }
 ```
 
