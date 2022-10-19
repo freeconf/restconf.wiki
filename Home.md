@@ -1,6 +1,9 @@
+# General
 * [[Why RESTCONF]]
 * [[History of FreeCONF Project]]
 * [[Resources]]
 * [[Examples]]
-* [[Interfacing with a RESTCONF API]]
 
+# Developers
+* [[Edit Node Traversal]]
+* [[Interfacing with a RESTCONF API]]
