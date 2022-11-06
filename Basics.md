@@ -40,6 +40,8 @@ Before we get into how to build the bridge, here are some of the data structures
 
 [device.Device](https://pkg.go.dev/github.com/freeconf/restconf/device#Device) - A collection of one or more browsers. This enables you to host multiple, independent APIs from a single RESTCONF server.  For example you could host `mongo-app` and `user-manager` in the same application and reuse `mongo-app` for all applications that use Mongo to configure all mongo based application the same way.
 
+![](freeconf-node.drawio.png)
+
 ## Useful FreeCONF data structures for implementing an API bridge
 
 As an application developer impementing an API, you are going to be building a network of data structures that implement `node.Node` interface as the bridge between your application to the protocols like RESTCONF.
@@ -60,7 +62,7 @@ You are not limited to these implementations, but anything can captured using th
 
 [nodeutil.Dump](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Dump) - Wrap any node and see a trace of all interactions with node
 
-## Examples
+## Implementing your first node
 
 In [[Getting Started]] you see all the pieces to assemble to a basic API working with single field.  What direction you go after that will depend on how complex your application is or how it was designed.
 
