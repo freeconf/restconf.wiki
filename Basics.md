@@ -46,11 +46,11 @@ Before we get into how to build the bridge, here are some of the data structures
 
 As an application developer impementing an API, you are going to be building a network of data structures that implement `node.Node` interface as the bridge between your application to the protocols like RESTCONF.
 
-[nodeutil.Basic](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Basic) - bare bones implementation of node.Node. Can be thought of as an abstract class.
+[nodeutil.Basic](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Basic) - bare bones implementation of node.Node. Can be thought of as an abstract class so you need to provide all your own implementation.
 
-[nodeutil.Reflect](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Reflect) - Uses Go's reflect API to align fields and objects with by name.  Also handles Go's `map` data structures using map keys to find data.
+[nodeutil.Reflect](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Reflect) - Uses Go's reflect API to align fields and objects with by name.  Also handles Go's `map` data structures using map keys to find data.  This is useful when your data structure names generally align with your YANG identity names.
 
-[nodeutil.Extend](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Extend) - Allows you to wrap any other node implementation (e.g. `Reflect` and `Basic`) and implement just custom operations.
+[nodeutil.Extend](https://pkg.go.dev/github.com/freeconf/yang/nodeutil#Extend) - Allows you to wrap any other node implementation (e.g. `Reflect` and `Basic`) and implement just custom operations where maybe identity names differ or custom handling is required.
 
 You are not limited to these implementations, but anything can captured using these three implementations.  There are lots of example for using these data structures to build your bridge.
 
@@ -64,6 +64,8 @@ You are not limited to these implementations, but anything can captured using th
 
 ## Implementing your first node
 
-In [[Getting Started]] you see all the pieces to assemble to a basic API working with single field.  What direction you go after that will depend on how complex your application is or how it was designed.
+Be sure to read code docs for [node.Node](https://pkg.go.dev/github.com/freeconf/yang/node#Node) that goes through all many the roles Node plays.
+
+It would be a good idea to review the [[Getting Started]] you see all the pieces to assemble basic API support into your application.
 
 ### 
