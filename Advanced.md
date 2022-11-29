@@ -39,8 +39,8 @@ func myNode() node.Node {
 There are a number of breaking changes in FreeCONF yang and restconf libraries needed to be made to be in compliance with RFC.  This is of course important so FreeCONF can be used with other libraries.  In order to not break existing codebases, there are two data structures that you can use to restore previous operations until you have time to port your code over to the stricter compliance.  Eventually this legacy mode will be removed.
 
 ```go
-restconf.Compliance = restconf.LegacyCompliance
-yang.Compliance = yang.LegacyCompliance
+restconf.Compliance = restconf.Simplistic
+yang.Compliance = yang.Simplistic
 ```
 
 
